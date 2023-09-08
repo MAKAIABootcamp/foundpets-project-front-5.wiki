@@ -17,3 +17,4 @@ En resumen, el problema es la falta de una plataforma eficiente y accesible que 
 *   [Características del usuario](https://github.com/MAKAIABootcamp/foundpets-project-front-5/wiki/Caracter%C3%ADsticas-del-Usuario)
 *   [Usuarios Extremos](https://github.com/MAKAIABootcamp/foundpets-project-front-5/wiki/Usuarios-Extremos)
 *   [Figura del experto](https://github.com/MAKAIABootcamp/foundpets-project-front-5/wiki/Figura-del-Experto)
+*   [Guia de preguntas](https://github.com/MAKAIABootcamp/foundpets-project-front-5/wiki/Preguntas-para-la-Gu%C3%ADa-de-Preguntas)
