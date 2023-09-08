@@ -14,7 +14,7 @@ La pérdida de una mascota es una experiencia angustiante y desgarradora que afe
 
 En resumen, el problema es la falta de una plataforma eficiente y accesible que permita a los dueños de mascotas buscar y encontrar a sus animales extraviados de manera rápida y efectiva. También existe la necesidad de integrar a expertos en mascotas y brindar apoyo a aquellos que pueden no estar completamente familiarizados con la tecnología. El proyecto "Found Pets" busca abordar estos desafíos y proporcionar una solución completa para la reunión de mascotas extraviadas con sus dueños.
 
-
+[Características del usuario](https://github.com/MAKAIABootcamp/foundpets-project-front-5/wiki/Caracter%C3%ADsticas-del-Usuario)
 
 ## **Usuarios Extremos:**
 
